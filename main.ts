@@ -1,3 +1,12 @@
+// A New Year vow collapses before breakfast even begins.
+// The alarm clock becomes both opponent and unwilling accomplice.
+// Snoozing with professional skill makes failure sound impressive.
+// Dream productivity supplies the shower and coffee for free.
+// Reality remains comfortably horizontal beneath warm blankets.
+// The confession feels familiar to anyone negotiating with mornings.
+// Specific routine details make the imagined success vivid.
+// Self-deprecation keeps the broken resolution light, not bitter.
+// Timing turns an ordinary habit into a neat punchline.
 // Entry: a confession about a resolution broken almost immediately.
 // The goal was simple: stop snoozing the morning alarm.
 // Instead, the snooze was performed with expert-level professionalism.
