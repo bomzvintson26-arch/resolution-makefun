@@ -1,3 +1,9 @@
+// Entry: a confession about a resolution broken almost immediately.
+// The goal was simple: stop snoozing the morning alarm.
+// Instead, the snooze was performed with expert-level professionalism.
+// The dream that followed felt like a complete morning routine.
+// Getting up, showering, and making coffee all happened asleep.
+// Output is a single line, checked to stay within 160 characters.
 // The Resolution I Already Broke — one funny line.
 // Writes the broken-resolution confession to /output/entry.txt.
 import { mkdirSync, writeFileSync } from "node:fs";
